@@ -17,11 +17,11 @@ window.URIDE_DATA = Object.freeze({
     Object.freeze({ destination: "Cameron Highlands", destinationZh: "Cameron Highlands", route: "KLIA / KLIA2 ⇄ Cameron Highlands", routeZh: "KLIA / KLIA2 ⇄ Cameron Highlands", prices: [550, 750, 850] }),
     Object.freeze({ destination: "Teluk Intan", destinationZh: "Teluk Intan", route: "KLIA / KLIA2 ⇄ Teluk Intan", routeZh: "KLIA / KLIA2 ⇄ Teluk Intan", prices: [550, 800, 900] }),
     Object.freeze({ destination: "Ayer Tawar / Sitiawan", destinationZh: "Ayer Tawar / Sitiawan", route: "KLIA / KLIA2 ⇄ Ayer Tawar / Sitiawan", routeZh: "KLIA / KLIA2 ⇄ Ayer Tawar / Sitiawan", prices: [580, 800, 850] }),
-    Object.freeze({ destination: "Penang", destinationZh: "Penang", route: "KLIA / KLIA2 ⇄ Penang", routeZh: "KLIA / KLIA2 ⇄ Penang", prices: [700, 1050, 1200] })
+    Object.freeze({ destination: "Penang", destinationZh: "Penang", route: "KLIA / KLIA2 ⇄ Penang", routeZh: "KLIA / KLIA2 ⇄ Penang", prices: [850, 1200, 1200] })
   ]),
   interstateTransfer: Object.freeze([
-    Object.freeze({ destination: "Penang", destinationZh: "Penang", route: "Ipoh ⇄ Penang", routeZh: "Ipoh ⇄ Penang", prices: [380, 580, 630] }),
-    Object.freeze({ destination: "Malacca", destinationZh: "Malacca", route: "Ipoh ⇄ Malacca", routeZh: "Ipoh ⇄ Malacca", prices: [550, 750, 800] }),
+    Object.freeze({ destination: "Penang", destinationZh: "Penang", route: "Ipoh ⇄ Penang", routeZh: "Ipoh ⇄ Penang", prices: [420, 620, 680] }),
+    Object.freeze({ destination: "Malacca", destinationZh: "Malacca", route: "Ipoh ⇄ Malacca", routeZh: "Ipoh ⇄ Malacca", prices: [700, 1100, 1100] }),
     Object.freeze({ destination: "Genting Highlands", destinationZh: "Genting Highlands", route: "Ipoh ⇄ Genting Highlands", routeZh: "Ipoh ⇄ Genting Highlands", prices: [450, 700, 800] }),
     Object.freeze({ destination: "Cameron Highlands", destinationZh: "Cameron Highlands", route: "Ipoh ⇄ Cameron Highlands", routeZh: "Ipoh ⇄ Cameron Highlands", prices: [450, 600, 700] }),
     Object.freeze({ destination: "Johor", destinationZh: "Johor", route: "Ipoh ⇄ Johor", routeZh: "Ipoh ⇄ Johor", prices: [750, 1200, 1200] })
@@ -196,3 +196,4 @@ window.URIDE_DATA = Object.freeze({
   ]),
   meetAndGreet: Object.freeze({ price: 50, unit: "per service" })
 });
+
