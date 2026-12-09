@@ -156,6 +156,21 @@ window.URIDE_DATA = Object.freeze({
   ]),
   recentTransfers: Object.freeze([
     Object.freeze({
+      monthKey: "2026-11",
+      titleEn: "November 2026 Transfer Records",
+      titleZh: "2026年11月接送记录",
+      published: true,
+      photos: Object.freeze([
+        Object.freeze({ id: "november-01", sharedImage: "public/images/recent-transfers/recent-transfer-november-2026-01.png", date: null, route: null, vehicle: null, displayOrder: 0, published: true }),
+        Object.freeze({ id: "november-02", sharedImage: "public/images/recent-transfers/recent-transfer-november-2026-02.png", date: null, route: null, vehicle: null, displayOrder: 1, published: true }),
+        Object.freeze({ id: "november-03", sharedImage: "public/images/recent-transfers/recent-transfer-november-2026-03.png", date: null, route: null, vehicle: null, displayOrder: 2, published: true }),
+        Object.freeze({ id: "november-04", sharedImage: "public/images/recent-transfers/recent-transfer-november-2026-04.png", date: null, route: null, vehicle: null, displayOrder: 3, published: true }),
+        Object.freeze({ id: "november-05", sharedImage: "public/images/recent-transfers/recent-transfer-november-2026-05.png", date: null, route: null, vehicle: null, displayOrder: 4, published: true }),
+        Object.freeze({ id: "november-06", sharedImage: "public/images/recent-transfers/recent-transfer-november-2026-06.png", date: null, route: null, vehicle: null, displayOrder: 5, published: true }),
+        Object.freeze({ id: "november-07", sharedImage: "public/images/recent-transfers/recent-transfer-november-2026-07.png", date: null, route: null, vehicle: null, displayOrder: 6, published: true })
+      ])
+    }),
+    Object.freeze({
       monthKey: "2026-10",
       titleEn: "October 2026 Transfer Records",
       titleZh: "2026年10月接送记录",
